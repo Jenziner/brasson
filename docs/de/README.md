@@ -29,6 +29,6 @@ Geplant ist zudem der **Kontaktor**, ein Coaching-Agent, der durch die Methode b
 5. [Übergang in DCMT](05-handover-dcmt.md)
 6. [Versionen und Grenzen](06-versions-and-limits.md)
 7. [Fehlersuche](07-troubleshooting.md)
-8. Übung: Mitarbeitereintritt im BAHT (folgt)
+8. [Übung: Mitarbeitereintritt im BAHT (Scriba)](08-exercise-onboarding.md)
 
 Beispiel zum Anschauen: [Jenziner/baht-Zulassungen](https://github.com/Jenziner/baht-Zulassungen).
