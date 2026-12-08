@@ -25,10 +25,10 @@ Geplant ist zudem der **Kontaktor**, ein Coaching-Agent, der durch die Methode b
 1. [Voraussetzungen und Rollen](01-prerequisites.md)
 2. [GitHub-Einstieg (Quick'n'Dirty)](02-github-quickstart.md)
 3. Einrichtung je KI-Tool: [Perplexity](03-setup-perplexity.md), [ChatGPT](03-setup-chatgpt.md), [Claude](03-setup-claude.md)
-4. Anwendung der Kette (folgt)
-5. Übergang in DCMT (folgt)
+4. [Anwendung der Kette](04-application.md)
+5. [Übergang in DCMT](05-handover-dcmt.md)
 6. [Versionen und Grenzen](06-versions-and-limits.md)
-7. Fehlersuche (folgt)
+7. [Fehlersuche](07-troubleshooting.md)
 8. Übung: Mitarbeitereintritt im BAHT (folgt)
 
 Beispiel zum Anschauen: [Jenziner/baht-Zulassungen](https://github.com/Jenziner/baht-Zulassungen).
