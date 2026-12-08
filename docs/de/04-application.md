@@ -51,7 +51,7 @@ Mensor arbeitet in Runden, die sich gegenseitig ändern dürfen: Register, Gesch
 
 Mensor rät nichts. Fehlt ihm ActaNova-Wissen, fragt er nach. Technische IDs, etwa die Konfigurationstyp-ID einer Komponente, liefert immer du. Passwörter und Schlüssel gehören nie in die Spezifikation.
 
-**Ergebnis im Projekt-Repo:** `spec/` mit `kontext.yaml`, `typen.yaml`, `STATUS.md`, `rueckfragen.md`, `entscheidungen/`. Im ersten PR kopiert Mensor `tools/mensor_check.py` und die Action `an-mensor-check.yml`.
+**Ergebnis im Projekt-Repo:** `spec/` mit `kontext.yaml`, `typen.yaml`, `STATUS.md`, `rueckfragen.md`, `entscheidungen/`. Im ersten PR kopiert Mensor `tools/mensor_check.py` und die Action `mensor-check.yml`.
 
 **Fertig, wenn:** der vereinbarte Ausschnitt entschieden, gemergt und für Machinator bereit ist.
 
@@ -75,7 +75,7 @@ Spezifiziere und erzeuge nicht alles auf einmal. Wähle einen kleinen, durchgän
 ## Aufbau des Projekt-Repos
 
 ```
-.github/workflows/   Actions (spec-check, an-mensor-check, build-transport)
+.github/workflows/   Actions (spec-check, mensor-check, build-transport)
 docs/                Use-Case-Doku (Scriba)
 spec/                Spezifikation (Mensor)
 code/                Code und Transportdateien, STATUS.md und IMPORT-LOG.md (Machinator)
