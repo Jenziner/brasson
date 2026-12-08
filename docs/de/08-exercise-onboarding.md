@@ -1,6 +1,6 @@
 # 8. Übung: Mitarbeitereintritt im BAHT (Scriba)
 
-Diese Übung führt dich mit dem Agenten **Scriba (ucg)** durch einen kleinen, fiktiven Fall. Sie zeigt das Vorgehen. Musterergebnisse gibt es noch nicht, die Übung wird später ausgebaut. Der Fall ist bewusst technologieneutral: Du brauchst weder ActaNova-Kenntnisse noch eine ActaNova-Umgebung.
+Diese Übung führt dich mit dem Agenten **Scriba** durch einen kleinen, fiktiven Fall. Sie zeigt das Vorgehen. Musterergebnisse gibt es noch nicht, die Übung wird später ausgebaut. Der Fall ist bewusst technologieneutral: Du brauchst weder ActaNova-Kenntnisse noch eine ActaNova-Umgebung.
 
 ## Der Fall
 

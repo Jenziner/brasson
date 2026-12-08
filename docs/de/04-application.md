@@ -14,7 +14,7 @@ Reihenfolge: **Scriba** (Use Cases), dann der **Plattform-Entscheid**, dann **Me
 
 Wird ein Vorhaben zu gross (mehr als etwa 20 Nachrichten), schlägt der Agent Teil-Chats mit fertigen Start-Prompts vor. Du entscheidest.
 
-## Schritt 1: Scriba (ucg)
+## Schritt 1: Scriba
 
 **Wer:** Fachspezialist, optional mit Business Analyst.
 **Ziel:** Eine abgenommene Use-Case-Dokumentation für EINE Fachanwendung, technologieneutral.
@@ -37,12 +37,12 @@ Nach der Use-Case-Doku entscheidest du bewusst, auf welcher Technologie umgesetz
 
 Halte den Entscheid schriftlich fest, zum Beispiel im README des Projekt-Repos. Eine feste Vorlage gibt es noch nicht. **Heute gibt es Agenten nur für den Pfad ActaNova.** Für andere Plattformen stehen noch keine Agenten bereit.
 
-## Schritt 2: Mensor (ans)
+## Schritt 2: ActaNova-Mensor
 
 **Wer:** Fachspezialist mit guten ActaNova-Kenntnissen, mit aktiver Unterstützung des Business Analysten.
 **Ziel:** Aus der abgenommenen Use-Case-Doku eine ActaNova-Spezifikation: was wird wie umgesetzt, und warum.
 
-Im Intake gibst du den Konfigurationskontext an: Departement-Kürzel, Amt-Kürzel, GeKonf-Name und GeKonf-Kürzel (nur Buchstaben und Ziffern), das ucg-Repo und die Version der Use-Case-Doku, die Sprachen der Bezeichnungen, vorhandene Prozessvorlagen und den Ausschnitt (Durchstich), der jetzt spezifiziert wird. Später fragt Mensor nach der Ziel-Ordnungsposition (TransportID im Zielsystem).
+Im Intake gibst du den Konfigurationskontext an: Departement-Kürzel, Amt-Kürzel, GeKonf-Name und GeKonf-Kürzel (nur Buchstaben und Ziffern), das scriba-Repo und die Version der Use-Case-Doku, die Sprachen der Bezeichnungen und vorhandene Prozessvorlagen. Später fragt Mensor nach der Ziel-Ordnungsposition (TransportID im Zielsystem), das ist bei der Entwicklungsinstanz anders als in der Produktionsinstanz.
 
 Mensor arbeitet in Runden, die sich gegenseitig ändern dürfen: Register, Geschäfte, Struktur, Fachdaten, Prozesse, Konfiguration und Vorlagen. Zwei Mechanismen sind wichtig:
 
@@ -51,16 +51,16 @@ Mensor arbeitet in Runden, die sich gegenseitig ändern dürfen: Register, Gesch
 
 Mensor rät nichts. Fehlt ihm ActaNova-Wissen, fragt er nach. Technische IDs, etwa die Konfigurationstyp-ID einer Komponente, liefert immer du. Passwörter und Schlüssel gehören nie in die Spezifikation.
 
-**Ergebnis im Projekt-Repo:** `spec/` mit `kontext.yaml`, `typen.yaml`, `STATUS.md`, `rueckfragen.md`, `entscheidungen/`. Im ersten PR kopiert Mensor `tools/ans_check.py` und die Action `ans-check.yml`.
+**Ergebnis im Projekt-Repo:** `spec/` mit `kontext.yaml`, `typen.yaml`, `STATUS.md`, `rueckfragen.md`, `entscheidungen/`. Im ersten PR kopiert Mensor `tools/an-mensor_check.py` und die Action `an-mensor-check.yml`.
 
 **Fertig, wenn:** der vereinbarte Ausschnitt entschieden, gemergt und für Machinator bereit ist.
 
-## Schritt 3: Machinator (and)
+## Schritt 3: ActaNova-Machinator
 
 **Wer:** Business Analyst oder Konfigurator. Der Konfigurator macht danach den Feinschliff.
 **Ziel:** Importierbare Transportdateien (Excel) einer Geschäftskonfiguration aus der entschiedenen Spezifikation.
 
-Machinator prüft zuerst, ob alles bereit ist: `kontext.yaml` vollständig, alle Entscheidungen des Ausschnitts entschieden, keine offene Rückfrage dazu. Sonst geht es zurück zu Mensor. Machinator erfindet keine Struktur. Lücken meldet er dir als Rückmeldung an Mensor und arbeitet nicht weiter.
+Machinator prüft zuerst, ob alles bereit ist: `kontext.yaml` vollständig, alle Entscheidungen des Ausschnitts entschieden, keine offene Rückfrage dazu. Sonst geht es zurück zu Mensor. Machinator erfindet keine Struktur. Lücken meldet er dir als Rückmeldung an Mensor.
 
 Die Dateien entstehen durch ein Skript (`tools/build_transport.py`), nicht durch die KI selbst. Die GitHub-Action führt es bei jedem PR aus und legt die nummerierten Dateien `code/NN_*.xlsx` auf den PR-Branch. Der Chat stellt sie zusätzlich als Download bereit und zeigt eine Tabelle der erzeugten Zeilen. **Die Excel-Dateien werden nie von Hand korrigiert.** Fehler behebst du in der Spezifikation, im Schema oder im Generator.
 
@@ -75,11 +75,11 @@ Spezifiziere und erzeuge nicht alles auf einmal. Wähle einen kleinen, durchgän
 ## Aufbau des Projekt-Repos
 
 ```
-.github/workflows/   Actions (spec-check, ans-check, build-transport)
+.github/workflows/   Actions (spec-check, an-mensor-check, build-transport)
 docs/                Use-Case-Doku (Scriba)
-spec/                ActaNova-Spezifikation (Mensor)
-code/                Transportdateien, STATUS.md und IMPORT-LOG.md (Machinator)
-tools/               Skripte (spec_check.py, ans_check.py, build_transport.py, schema/)
+spec/                Spezifikation (Mensor)
+code/                Code und Transportdateien, STATUS.md und IMPORT-LOG.md (Machinator)
+tools/               Skripte (spec_check.py, an-mensor_check.py, build_transport.py, schema/)
 README.md
 ```
 

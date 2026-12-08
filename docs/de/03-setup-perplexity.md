@@ -13,14 +13,14 @@ Hinweis: Menünamen ändern sich. Wo ein Pfad nicht sicher belegt ist, steht **P
 ## Pro Agent: Space anlegen
 
 1. Neuen Space anlegen, Name z. B. `BRASSON Scriba`, `BRASSON Mensor`, `BRASSON Machinator`.
-2. Im Feld für die **Anweisungen** (Instructions) den Prompt eintragen: Im Agenten-Repo die Datei `system-prompt.md` öffnen (ucg, ans, and) und den Text **ab dem Wort ROLLE** kopieren. Der Prompt verweist selbst auf den korrekten Tag, nichts anpassen.
+2. Im Feld für die **Anweisungen** (Instructions) den Prompt eintragen: Im Agenten-Repo die Datei `system-prompt.md` öffnen (scriba, an-mensor, an-machinator) und den Text **ab dem Wort ROLLE** kopieren. Der Prompt verweist selbst auf den korrekten Tag, nichts anpassen.
 3. Im Space den **GitHub-Connector** aktivieren.
 
 ## Testen
 
 Neuen Chat im Space starten und «Hallo» schreiben. Der Agent muss:
 
-- seine Regeln aus dem Agenten-Repo lesen und die Version nennen können (ucg v1.0.0, ans v2.5.0, and v2.5.0),
+- seine Regeln aus dem Agenten-Repo lesen und die Version nennen können (scriba v1.1.0, an-mensor v2.6.0, an-machinator v2.6.0),
 - nach Profil, Projekt-Repo und Ziel-Branch fragen.
 
 Kann er das Repo nicht lesen, sagt er es sofort. Dann: Fallback mit Datei-Anhängen, siehe [Wenn etwas nicht klappt](03-setup-claude.md#wenn-etwas-nicht-klappt).

@@ -6,9 +6,11 @@
 
 BRASSON (the name is a steampunk nod to a city of machines) guides a business case from the first idea to an implementation on a chosen platform. Each step is carried out in a chat with an AI agent. The agents are rule sets stored in GitHub repositories. They write their results as pull requests into *your* project repository. You decide, you approve, you merge.
 
+
+
 ## The path
 
-Every BRASSON path has the same four steps. The second one is a conscious human decision:
+Every BRASSON path has the same four steps. The second one is a conscious human decision (HITL):
 
 1. **Use-case documentation:** always technology-neutral.
 2. **Platform decision:** a human decision. Which technology will implement this?
@@ -19,8 +21,8 @@ The ActaNova path is the first one that has been built with AI agents. The overa
 
 ```mermaid
 flowchart LR
-  A["1 Use-case documentation<br/>Scriba (ucg) - technology-neutral"] --> D{{"2 Platform decision"}}
-  D --> B1["3 ActaNova specification<br/>Mensor (ans)"] --> C1["4 GeKonf transport files<br/>Machinator (and)"]
+  A["1 Use-case documentation - technology-neutral"] --> D{{"2 Platform decision"}}
+  D --> B1["3 ActaNova specification"] --> C1["4 GeKonf transport files"]
   D -.-> B2["3 Web app specification<br/>Node.js / JavaScript"] -.-> C2["4 Web application code"]
   D -.-> B3["3 UiPath specification"] -.-> C3["4 UiPath automation"]
   D -.-> B4["3 SAP specification"] -.-> C4["4 SAP configuration<br/>and transport"]
@@ -28,18 +30,24 @@ flowchart LR
 
 Configuration is treated like code: versioned, reviewed and tested. The same holds for ITIL-style change management of configurations as for programmed applications.
 
+
+
 ## The agents
 
-| Step | Role | Agent repository | Path | Output |
+| Step | BRASSON-Role | Agent repository | Path | Output |
 |---|---|---|---|---|
-| 1 | **Scriba** | [Jenziner/ucg](https://github.com/Jenziner/ucg) (UseCase Generator) | generic | Approved use-case documentation in `docs/` |
-| 3 | **Mensor** | [Jenziner/ans](https://github.com/Jenziner/ans) (ActaNova Specification Generator) | ActaNova | ActaNova specification in `spec/` |
-| 4 | **Machinator** | [Jenziner/and](https://github.com/Jenziner/and) (ActaNova GeKonf Developer) | ActaNova | Excel transport files in `code/` |
+| 1 | **Scriba** | [Jenziner/scriba](https://github.com/Jenziner/scriba) (UseCase Generator) | generic | Approved use-case documentation in `docs/` |
+| 3 | **Mensor** | [Jenziner/an-mensor](https://github.com/Jenziner/an-mensor) (ActaNova Specification Generator) | ActaNova | ActaNova specification in `spec/` |
+| 4 | **Machinator** | [Jenziner/an-machinator](https://github.com/Jenziner/an-machinator) (ActaNova GeKonf Developer) | ActaNova | Excel transport files in `code/` |
 | accompanying | **Kontaktor** (planned) | this repository | generic | Coaching through the method |
 
-A *GeKonf* (Geschäftskonfiguration) is a set of related Excel transport files that generate the configuration elements in ActaNova with which one specific business task is ideally supported. Worked example: [Jenziner/baht-Zulassungen](https://github.com/Jenziner/baht-Zulassungen) (fictional federal office BAHT, public repository).
-
 More agents may join later, for other platforms or programming languages. Their roles follow the same pattern: a Mensor specifies for a platform, a Machinator implements it.
+
+
+
+### About the ActaNova implementation
+
+A *GeKonf* (Geschäftskonfiguration) is a set of related Excel transport files that generate the configuration elements in ActaNova with which one specific business task is ideally supported. Worked example: [Jenziner/baht-Zulassungen](https://github.com/Jenziner/baht-Zulassungen) (fictional federal office BAHT, public repository).
 
 ## Principles
 
@@ -50,9 +58,13 @@ More agents may join later, for other platforms or programming languages. Their 
 - Each agent prompt is pinned to a release tag. Use the tag documented in the agent's README.
 - Only unclassified data (Swiss data protection) belongs in these chats and repositories.
 
+
+
 ## Limits
 
-The ucg agent is generic and can be used for any target. The limits of the ActaNova path (ans and and) are listed in [docs/de/06-versions-and-limits.md](docs/de/06-versions-and-limits.md). Important: many ActaNova business objects, process elements and field rules are not yet supported.
+The scriba agent is generic and can be used for any target. The limits of the ActaNova path (an-mensor and an-machinator) are listed in [docs/de/06-versions-and-limits.md](docs/de/06-versions-and-limits.md). Important: some ActaNova business objects, process elements and field rules are not yet supported.
+
+
 
 ## Related approaches
 
@@ -62,7 +74,9 @@ Writing a specification before code is a widespread pattern, known as spec-drive
 - [Kiro](https://kiro.dev/docs/specs/) works through requirements, design and tasks.
 - Martin Fowler's [overview](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) distinguishes spec-first, spec-anchored and spec-as-source.
 
-BRASSON differs in three ways. The platform decision is an explicit gate between the technology-neutral requirements and the platform-specific specification. The target is often a configuration rather than program code, produced by a deterministic generator and never corrected by hand. And approval is designed for domain experts: profiles, reading versions and confirmations in the chat.
+Where BRASSON differs: The platform decision is an explicit gate between the technology-neutral requirements and the platform-specific specification.
+
+
 
 ## Glossary
 
@@ -73,6 +87,8 @@ BRASSON differs in three ways. The platform decision is an explicit gate between
 | Gate | A point where a human must explicitly confirm before work continues |
 | Slice (Durchstich) | A small part of the solution that is specified and implemented end to end |
 | GeKonf | Business configuration for ActaNova (set of Excel transport files) |
+
+
 
 ## Status
 

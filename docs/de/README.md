@@ -10,13 +10,11 @@ Use-Case-Doku (technologieneutral), danach ein bewusster **Plattform-Entscheid**
 
 ## Agenten und Repos
 
-Die Namen stehen nur hier und im Haupt-README. Falls Repos umbenannt oder umgezogen werden, muss nur diese Tabelle angepasst werden.
-
 | Rolle | Agent | Repo | Aufgabe | Aktueller Tag |
 |---|---|---|---|---|
-| Scriba | ucg | [Jenziner/ucg](https://github.com/Jenziner/ucg) | Use-Case-Doku, technologieneutral | v1.0.0 |
-| Mensor | ans | [Jenziner/ans](https://github.com/Jenziner/ans) | ActaNova-Spezifikation | v2.5.0 |
-| Machinator | and | [Jenziner/and](https://github.com/Jenziner/and) | Transportdateien (Excel) einer GeKonf | v2.5.0 |
+| Scriba | scriba | [Jenziner/scriba](https://github.com/Jenziner/scriba) | Use-Case-Doku, technologieneutral | v1.1.0 |
+| Mensor | an-mensor | [Jenziner/an-mensor](https://github.com/Jenziner/an-mensor) | ActaNova-Spezifikation | v2.6.0 |
+| Machinator | an-machinator | [Jenziner/an-machinator](https://github.com/Jenziner/an-machinator) | ActaNova-Transportdateien (Excel) einer GeKonf | v2.6.0 |
 
 Geplant ist zudem der **Kontaktor**, ein Coaching-Agent, der durch die Methode begleitet.
 

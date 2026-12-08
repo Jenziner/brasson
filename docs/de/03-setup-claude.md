@@ -9,7 +9,7 @@ Hinweis: Menünamen ändern sich. Wo ein Pfad nicht sicher belegt ist, steht **P
 In Claude gibt es zwei verschiedene Dinge. Verwechsle sie nicht:
 
 - **GitHub-Integration im Projektwissen:** Repo-Dateien werden ins Projekt eingelesen. Das ist nur lesend.
-- **GitHub-Connector (MCP):** Claude greift im Chat live auf GitHub zu und kann, je nach Berechtigung, Branches, Commits und Pull Requests schreiben. **Diesen** brauchen die Agenten. Ein Kollege hat bestätigt, dass Pfad A (Lesen der Agenten-Repos und Schreiben per PR) mit Claude funktioniert.
+- **GitHub-Connector (MCP):** Claude greift im Chat live auf GitHub zu und kann, je nach Berechtigung, Branches, Commits und Pull Requests schreiben. **Diesen** brauchen die Agenten.
 
 ## Einmalig: GitHub verbinden
 
@@ -25,10 +25,10 @@ In Claude gibt es zwei verschiedene Dinge. Verwechsle sie nicht:
 
 ## Testen
 
-Neuen Chat im Projekt starten und «Hallo» schreiben. Der Agent muss seine Regeln aus dem Agenten-Repo lesen, die Version nennen (ucg v1.0.0, ans v2.5.0, and v2.5.0) und nach Profil, Projekt-Repo und Ziel-Branch fragen.
+Neuen Chat im Projekt starten und «Hallo» schreiben. Der Agent muss seine Regeln aus dem Agenten-Repo lesen, die Version nennen (scriba v1.1.0, an-mensor v2.6.0, an-machinator v2.6.0) und nach Profil, Projekt-Repo und Ziel-Branch fragen.
 
 ## Wenn etwas nicht klappt
 
-- **Der Agent kann das Agenten-Repo nicht lesen:** Er sagt es sofort. Lade `playbook.md` und den Ordner `templates/` (bei and: `tools/`) aus dem Repo herunter und hänge sie im Chat an.
+- **Der Agent kann das Agenten-Repo nicht lesen:** Er sagt es sofort. Lade `playbook.md` und den Ordner `templates/` (bei an-machinator: `tools/`) aus dem Repo herunter und hänge sie im Chat an.
 - **Der Agent kann nicht ins Projekt-Repo schreiben:** Ausweichweg aus [Kapitel 2](02-github-quickstart.md).
 - **Falsche Version:** Der Prompt muss den Tag aus dem Agenten-README nennen. Kopiere den Prompt neu.

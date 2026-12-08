@@ -20,4 +20,4 @@ Hinweis: Menünamen ändern sich. Wo ein Pfad nicht sicher belegt ist, steht **P
 
 ## Testen
 
-Neuen Chat im Projekt starten und «Hallo» schreiben. Der Agent muss seine Regeln aus dem Agenten-Repo lesen können, die Version nennen (ucg v1.0.0, ans v2.5.0, and v2.5.0) und nach Profil, Projekt-Repo und Ziel-Branch fragen. Kann er das nicht, siehe Ausweichweg: `playbook.md` und `templates/` aus dem Agenten-Repo herunterladen und im Chat als Dateien hochladen.
+Neuen Chat im Projekt starten und «Hallo» schreiben. Der Agent muss seine Regeln aus dem Agenten-Repo lesen können, die Version nennen (scriba v1.1.0, an-mensor v2.6.0, an-machinator v2.6.0) und nach Profil, Projekt-Repo und Ziel-Branch fragen. Kann er das nicht, siehe Ausweichweg: `playbook.md` und `templates/` aus dem Agenten-Repo herunterladen und im Chat als Dateien hochladen.

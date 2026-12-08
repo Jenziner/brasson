@@ -16,7 +16,7 @@ Kein GitHub-Kurs, nur das, was du für BRASSON brauchst. Wer Git schon kennt, ü
 ## In 5 Schritten
 
 1. **Konto anlegen** auf github.com. Für den Test mit privater Mailadresse. Zwei-Faktor-Anmeldung einschalten.
-2. **Repo anlegen:** Oben rechts das Plus-Symbol, dann neues Repository. Name und Sichtbarkeit wählen und die Option zum Anlegen einer README-Datei aktivieren. Ein leeres Repo ohne Startdatei ist für die Agenten unbrauchbar, weil dort noch kein Branch existiert.
+2. **Repo anlegen:** Oben rechts das Plus-Symbol, dann neues Repository. Name und Sichtbarkeit wählen und die Option zum Anlegen einer README-Datei aktivieren. Nur ein Projekttitel genügt, die Agenten können es bei Bedarf ergänzen.
 3. **KI-Chat arbeiten lassen.** Der Agent schlägt vor, welche Dateien er in welchen Branch schreibt, und fragt vorher um Bestätigung.
 4. **Pull Request prüfen:** Im Repo den Reiter für Pull Requests öffnen, den PR wählen und im Reiter für geänderte Dateien lesen, was neu ist. Grüne Zeilen sind neu, rote entfernt. Bei den Agenten laufen zusätzlich automatische Prüfungen (Actions). Ein rotes Kreuz heisst: zuerst klären, dann mergen.
 5. **Mergen:** Wenn alles stimmt, den PR zusammenführen. Danach liegt der Stand auf `main`, und der nächste Chat liest ihn.
@@ -34,4 +34,4 @@ Nicht jede Anbindung erlaubt Schreibzugriff (siehe Kapitel 3). Dann ist das der 
 
 - Der Agent mergt nie ohne dein ausdrückliches Ja.
 - Hauptstand (`main`) nie direkt bearbeiten, immer über Branch und PR.
-- Die Version eines Agenten ist im Repo als Tag markiert. Die Projekt-Repos halten die verwendete Version in ihren STATUS-Dateien fest.
+- Die Projekt-Repos halten die verwendete Version in ihren STATUS-Dateien fest.
