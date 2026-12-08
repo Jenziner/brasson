@@ -33,6 +33,8 @@ Die Agenten **Mensor (ans)** und **Machinator (and)** gelten nur für ActaNova. 
 
 ## Ein ehrlicher Hinweis
 
-Nicht alles, was der Agent anspricht, ist auch gut umgesetzt. Der Agent fragt zu einigen dieser Punkte durchaus Fragmente ab, etwa zu Aktivierungsbedingungen oder Befehlen in Prozessen. Die Umsetzung in den Transportdateien ist aber noch nicht tragfähig. Behandle solche Teile als Entwurf und plane sie in der manuellen Weiterentwicklung in DCMT ein. Was nicht in der Spezifikation steht, erzeugt Machinator nie.
+Nicht alles, was der Agent anspricht, ist auch gut umgesetzt. Der Agent fragt zu einigen dieser Punkte durchaus Fragmente ab, etwa zu Aktivierungsbedingungen oder Befehlen in Prozessen. Die Umsetzung in den Transportdateien ist aber noch nicht tragfähig. Behandle solche Teile als Entwurf und plane sie in der manuellen Weiterentwicklung im DCMT ein. Was nicht in der Spezifikation steht, erzeugt Machinator nie.
+
+**Befehlsaktivitäten** gelten generell als nicht umgesetzt: Berücksichtigt ist nur der Befehl `SetRecipient`, alle anderen Befehle sind nicht beschrieben. Auch wenn `SetRecipient` im Einzelfall funktionieren würde, plane Befehle nicht fest ein.
 
 Weitere Erweiterungen entstehen aus echten Beispielexporten und werden mit einem Import getestet.

@@ -8,7 +8,7 @@ BRASSON (the name is a steampunk nod to a city of machines) guides a business ca
 
 ## The path
 
-Every BRASSON path has the same three steps, with a conscious decision in between:
+Every BRASSON path has the same four steps. The second one is a conscious human decision:
 
 1. **Use-case documentation:** always technology-neutral.
 2. **Platform decision:** a human decision. Which technology will implement this?
@@ -19,11 +19,11 @@ The ActaNova path is the first one that has been built with AI agents. The overa
 
 ```mermaid
 flowchart LR
-  A["1 Use-case documentation<br/>Scriba (ucg) - technology-neutral"] --> D{{"Platform decision"}}
-  D --> B1["2 ActaNova specification<br/>Mensor (ans)"] --> C1["3 GeKonf transport files<br/>Machinator (and)"]
-  D -.-> B2["2 Web app specification<br/>Node.js / JavaScript"] -.-> C2["3 Web application code"]
-  D -.-> B3["2 UiPath specification"] -.-> C3["3 UiPath automation"]
-  D -.-> B4["2 SAP specification"] -.-> C4["3 SAP configuration<br/>and transport"]
+  A["1 Use-case documentation<br/>Scriba (ucg) - technology-neutral"] --> D{{"2 Platform decision"}}
+  D --> B1["3 ActaNova specification<br/>Mensor (ans)"] --> C1["4 GeKonf transport files<br/>Machinator (and)"]
+  D -.-> B2["3 Web app specification<br/>Node.js / JavaScript"] -.-> C2["4 Web application code"]
+  D -.-> B3["3 UiPath specification"] -.-> C3["4 UiPath automation"]
+  D -.-> B4["3 SAP specification"] -.-> C4["4 SAP configuration<br/>and transport"]
 ```
 
 Configuration is treated like code: versioned, reviewed and tested. The same holds for ITIL-style change management of configurations as for programmed applications.
@@ -33,8 +33,8 @@ Configuration is treated like code: versioned, reviewed and tested. The same hol
 | Step | Role | Agent repository | Path | Output |
 |---|---|---|---|---|
 | 1 | **Scriba** | [Jenziner/ucg](https://github.com/Jenziner/ucg) (UseCase Generator) | generic | Approved use-case documentation in `docs/` |
-| 2 | **Mensor** | [Jenziner/ans](https://github.com/Jenziner/ans) (ActaNova Specification Generator) | ActaNova | ActaNova specification in `spec/` |
-| 3 | **Machinator** | [Jenziner/and](https://github.com/Jenziner/and) (ActaNova GeKonf Developer) | ActaNova | Excel transport files in `code/` |
+| 3 | **Mensor** | [Jenziner/ans](https://github.com/Jenziner/ans) (ActaNova Specification Generator) | ActaNova | ActaNova specification in `spec/` |
+| 4 | **Machinator** | [Jenziner/and](https://github.com/Jenziner/and) (ActaNova GeKonf Developer) | ActaNova | Excel transport files in `code/` |
 | accompanying | **Kontaktor** (planned) | this repository | generic | Coaching through the method |
 
 A *GeKonf* (Geschäftskonfiguration) is a set of related Excel transport files that generate the configuration elements in ActaNova with which one specific business task is ideally supported. Worked example: [Jenziner/baht-Zulassungen](https://github.com/Jenziner/baht-Zulassungen) (fictional federal office BAHT, public repository).
