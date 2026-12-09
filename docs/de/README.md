@@ -8,15 +8,9 @@ Das Prinzip steht im [Haupt-README](../../README.md) (Englisch). Kurz: BRASSON i
 
 Use-Case-Doku (technologieneutral), danach ein bewusster **Plattform-Entscheid**, dann die Spezifikation für die gewählte Plattform und die Umsetzung. Heute ist der Pfad für ActaNova ausgearbeitet. Der Gesamtprozess ist bereit, auf weitere Technologien angewendet zu werden.
 
-## Agenten und Repos
+## Hilfe und Coaching mit KI
 
-| Rolle | Agent | Repo | Aufgabe | Aktueller Tag |
-|---|---|---|---|---|
-| Scriba | scriba | [Jenziner/scriba](https://github.com/Jenziner/scriba) | Use-Case-Doku, technologieneutral | v1.1.0 |
-| Mensor | an-mensor | [Jenziner/an-mensor](https://github.com/Jenziner/an-mensor) | ActaNova-Spezifikation | v2.6.0 |
-| Machinator | an-machinator | [Jenziner/an-machinator](https://github.com/Jenziner/an-machinator) | ActaNova-Transportdateien (Excel) einer GeKonf | v2.6.0 |
-
-Geplant ist zudem der **Kontaktor**, ein Coaching-Agent, der durch die Methode begleitet.
+Kopiere diesen Prompt 1:1 in deinen KI-Chat, das ist dein `Kontaktor`: [Starter-Prompt: BRASSON mit KI-Coach kennenlernen](00-starter-prompt.md)
 
 ## Lesereihenfolge
 
@@ -30,3 +24,13 @@ Geplant ist zudem der **Kontaktor**, ein Coaching-Agent, der durch die Methode b
 8. [Übung: Mitarbeitereintritt im BAHT (Scriba)](08-exercise-onboarding.md)
 
 Beispiel zum Anschauen: [Jenziner/baht-Zulassungen](https://github.com/Jenziner/baht-Zulassungen).
+
+## Agenten und Repos
+
+| Rolle | Agent | Repo | Aufgabe | Aktueller Tag |
+|---|---|---|---|---|
+| Scriba | scriba | [Jenziner/scriba](https://github.com/Jenziner/scriba) | Use-Case-Doku, technologieneutral | v1.1.0 |
+| Mensor | an-mensor | [Jenziner/an-mensor](https://github.com/Jenziner/an-mensor) | ActaNova-Spezifikation | v2.6.0 |
+| Machinator | an-machinator | [Jenziner/an-machinator](https://github.com/Jenziner/an-machinator) | ActaNova-Transportdateien (Excel) einer GeKonf | v2.6.0 |
+| Kontaktor | kontaktor | [Jenziner/brasson](https://github.com/Jenziner/brasson) | Hilfe und Coaching | v1.0.0 |
+
